@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+vbincom/
+venv/
+
+
+# Uploads
+pkg/static/uploads/
+pkg/static/property_images/
+
+# Database (if local)
+*.db
+*.sqlite3
